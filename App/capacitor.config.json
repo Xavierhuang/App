@@ -1,0 +1,10 @@
+{
+	"appId": "com.cuffingseason.app",
+	"appName": "Cuffing Season",
+	"webDir": "dist",
+	"packageClassList": [
+		"CAPCameraPlugin",
+		"GeolocationPlugin",
+		"PushNotificationsPlugin"
+	]
+}
